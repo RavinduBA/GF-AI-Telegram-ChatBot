@@ -10,22 +10,22 @@ importers:
     dependencies:
       '@grammyjs/auto-chat-action':
         specifier: 0.1.1
-        version: 0.1.1(grammy@1.36.1)
+        version: 0.1.1(grammy@1.38.4)
       '@grammyjs/commands':
         specifier: 1.0.8
-        version: 1.0.8(grammy@1.36.1)
+        version: 1.0.8(grammy@1.38.4)
       '@grammyjs/hydrate':
         specifier: 1.4.1
-        version: 1.4.1(grammy@1.36.1)
+        version: 1.4.1(grammy@1.38.4)
       '@grammyjs/i18n':
         specifier: 1.1.2
-        version: 1.1.2(grammy@1.36.1)
+        version: 1.1.2(grammy@1.38.4)
       '@grammyjs/parse-mode':
         specifier: 1.11.1
-        version: 1.11.1(grammy@1.36.1)
+        version: 1.11.1(grammy@1.38.4)
       '@grammyjs/runner':
         specifier: 2.0.3
-        version: 2.0.3(grammy@1.36.1)
+        version: 2.0.3(grammy@1.38.4)
       '@grammyjs/types':
         specifier: 3.20.0
         version: 3.20.0
@@ -45,8 +45,8 @@ importers:
         specifier: ^0.44.7
         version: 0.44.7(@types/pg@8.15.6)(pg@8.16.3)
       grammy:
-        specifier: 1.36.1
-        version: 1.36.1
+        specifier: 1.38.4
+        version: 1.38.4
       hono:
         specifier: 4.10.3
         version: 4.10.3
@@ -617,6 +617,9 @@ packages:
 
   '@grammyjs/types@3.20.0':
     resolution: {integrity: sha512-KIoikN5VTj6dcJpzMwXtouzaN3BZJ4jihBuEeXzWr25HtEfCF25V3dN11u+uNYi/9sBDvs0KCKZhyN/xFY0MBg==}
+
+  '@grammyjs/types@3.22.2':
+    resolution: {integrity: sha512-uu7DX2ezhnBPozL3bXHmwhLvaFsh59E4QyviNH4Cij7EdVekYrs6mCzeXsa2pDk30l3uXo7DBahlZLzTPtpYZg==}
 
   '@hono/node-server@1.14.2':
     resolution: {integrity: sha512-GHjpOeHYbr9d1vkID2sNUYkl5IxumyhDrUJB7wBp7jvqYwPFt+oNKsAPBRcdSbV7kIrXhouLE199ks1QcK4r7A==}
@@ -1535,8 +1538,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  grammy@1.36.1:
-    resolution: {integrity: sha512-NZxRWwdUPuVfjBVuycxgVx9TlGd0WYC1IRb5+/yrWeBpWkOVcEcbt3fQcn1oUiT8dcUDj9jqPIdnRltrYkXBew==}
+  grammy@1.38.4:
+    resolution: {integrity: sha512-z07Kin3HgRwMdy40KUs+c9fmNBvGlSxGwcqY8NAH0a8KULGFYEMQaFAo3ge0V5tvmgr02Jgubkf54KjHLAMCbw==}
     engines: {node: ^12.20.0 || >=14.13.1}
 
   graphemer@1.4.0:
@@ -2739,36 +2742,38 @@ snapshots:
 
   '@fluent/langneg@0.6.2': {}
 
-  '@grammyjs/auto-chat-action@0.1.1(grammy@1.36.1)':
+  '@grammyjs/auto-chat-action@0.1.1(grammy@1.38.4)':
     dependencies:
-      grammy: 1.36.1
+      grammy: 1.38.4
 
-  '@grammyjs/commands@1.0.8(grammy@1.36.1)':
+  '@grammyjs/commands@1.0.8(grammy@1.38.4)':
     dependencies:
-      grammy: 1.36.1
+      grammy: 1.38.4
 
-  '@grammyjs/hydrate@1.4.1(grammy@1.36.1)':
+  '@grammyjs/hydrate@1.4.1(grammy@1.38.4)':
     dependencies:
       abort-controller: 3.0.0
-      grammy: 1.36.1
+      grammy: 1.38.4
 
-  '@grammyjs/i18n@1.1.2(grammy@1.36.1)':
+  '@grammyjs/i18n@1.1.2(grammy@1.38.4)':
     dependencies:
       '@deno/shim-deno': 0.18.2
       '@fluent/bundle': 0.17.1
       '@fluent/langneg': 0.6.2
-      grammy: 1.36.1
+      grammy: 1.38.4
 
-  '@grammyjs/parse-mode@1.11.1(grammy@1.36.1)':
+  '@grammyjs/parse-mode@1.11.1(grammy@1.38.4)':
     dependencies:
-      grammy: 1.36.1
+      grammy: 1.38.4
 
-  '@grammyjs/runner@2.0.3(grammy@1.36.1)':
+  '@grammyjs/runner@2.0.3(grammy@1.38.4)':
     dependencies:
       abort-controller: 3.0.0
-      grammy: 1.36.1
+      grammy: 1.38.4
 
   '@grammyjs/types@3.20.0': {}
+
+  '@grammyjs/types@3.22.2': {}
 
   '@hono/node-server@1.14.2(hono@4.10.3)':
     dependencies:
@@ -3682,9 +3687,9 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  grammy@1.36.1:
+  grammy@1.38.4:
     dependencies:
-      '@grammyjs/types': 3.20.0
+      '@grammyjs/types': 3.22.2
       abort-controller: 3.0.0
       debug: 4.4.3
       node-fetch: 2.7.0
